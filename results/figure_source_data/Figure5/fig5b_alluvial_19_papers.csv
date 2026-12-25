@@ -1,0 +1,20 @@
+pmid,year,t57,v57,t98,v98,train_one_validate_other,both_in_training,in_17_replicators,s1,s2,s3,provisional_abstract_only,validation_class
+33407182,2021,True,False,False,True,True,False,False,Training only,Validation use,Not replicating,False,external_public_dataset
+34637689,2021,True,False,False,True,True,False,False,Training only,Validation use,Not replicating,False,external_public_dataset
+36017103,2022,True,False,False,True,True,False,False,Training only,Validation use,Not replicating,False,external_public_dataset
+38335213,2024,True,False,False,True,True,False,False,Training only,Validation use,Not replicating,False,external_public_dataset
+39697792,2024,True,False,False,True,True,False,False,Training only,Validation use,Not replicating,False,external_public_dataset
+35441443,2022,True,False,True,False,False,True,True,Training only,Training only,Replicating,False,no_dataset_validation
+36158807,2022,True,False,True,False,False,True,True,Training only,Training only,Replicating,False,external_public_dataset
+33362847,2020,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,no_dataset_validation
+34495251,2021,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,no_dataset_validation
+35036156,2021,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,no_dataset_validation
+36482903,2022,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,external_public_dataset
+38660376,2024,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,external_public_dataset
+41013440,2025,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,external_public_dataset
+42010735,2026,True,False,True,False,False,True,False,Training only,Training only,Not replicating,False,external_public_dataset
+33245093,2021,True,True,True,True,True,True,False,Training + validation,Validation use,Not replicating,False,internal_only
+35769488,2022,True,True,False,True,True,False,False,Training + validation,Validation use,Not replicating,False,external_public_dataset
+37737183,2023,True,True,True,True,True,True,False,Training + validation,Validation use,Not replicating,False,internal_only
+39512836,2024,True,True,False,True,True,False,False,Training + validation,Validation use,Not replicating,False,external_public_dataset
+39823264,2025,True,True,False,True,True,False,False,Training + validation,Validation use,Not replicating,False,external_public_dataset

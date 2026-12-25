@@ -1,0 +1,14 @@
+raw/
+processed/
+__pycache__/
+ipf/matrices/
+ipf/cache/
+ipf/audit_b1000.rds
+derived/
+*.pyc
+.Rhistory
+.RData
+scripts/figures_170mm/out/
+models/
+*.h5ad
+ipf/*.npz

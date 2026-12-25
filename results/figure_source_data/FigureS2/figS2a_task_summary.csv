@@ -1,0 +1,5 @@
+task,label,n_x,exceed_q95,expected,n_y,exceed_q95_log,below_q05_log,fdr_lt_0_1_log
+rupture_GSE98278,Rupture vs elective (GSE98278),103,2,5.15,103.0,2.0,15.0,0.0
+large_vs_small_GSE57691,Large vs small AAA (GSE57691),104,7,5.2,104.0,7.0,9.0,0.0
+wall_unpaired_excl15007,"Wall stress, unpaired (GSE205071)",104,6,5.2,,,,
+wall_paired_fix,"Wall stress, paired (GSE205071)",104,4,5.2,,,,

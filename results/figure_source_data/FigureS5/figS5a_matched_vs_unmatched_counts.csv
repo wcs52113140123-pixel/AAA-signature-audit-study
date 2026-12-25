@@ -1,0 +1,7 @@
+scoring,null,n_signatures,n_replicating,expected_under_null_approx,overlap_with_baseline,only_this,only_baseline,jaccard,kappa
+rank,matched,102,16,6.7,16,0,0,1.0,1.0
+rank,unmatched,102,22,6.7,15,7,1,0.652173913043478,0.742749054224464
+meanz,matched,102,24,6.7,14,10,2,0.538461538461538,0.630434782608696
+meanz,unmatched,102,33,6.7,15,18,1,0.441176470588235,0.508371385083714
+ssgsea,matched,102,15,6.7,15,0,1,0.9375,0.961968680089486
+ssgsea,unmatched,102,23,6.7,15,8,1,0.625,0.716841455891425

@@ -1,0 +1,13 @@
+signature_correlation,null_percentile,observed,null_mean,null_q025,null_q975,P_one_sided
+independent,0.9,29,13.272,7.0,20.0,9.99950002499875e-05
+independent,0.95,17,6.69765,2.0,12.0,0.00034998250087495624
+independent,0.975,10,3.3824,0.0,7.0,0.002599870006499675
+independent,0.98,7,2.70705,0.0,6.0,0.01929903504824759
+shared genes / geometric mean size,0.9,29,13.23675,6.0,22.0,0.0004999750012499375
+shared genes / geometric mean size,0.95,17,6.72335,2.0,13.0,0.0027498625068746564
+shared genes / geometric mean size,0.975,10,3.40085,0.0,8.0,0.006949652517374131
+shared genes / geometric mean size,0.98,7,2.71825,0.0,7.0,0.03089845507724614
+square root of the above,0.9,29,13.27945,6.0,24.0,0.004249787510624469
+square root of the above,0.95,17,6.73055,2.0,14.0,0.00919954002299885
+square root of the above,0.975,10,3.35595,0.0,9.0,0.016449177541122944
+square root of the above,0.98,7,2.715,0.0,8.0,0.046197690115494225

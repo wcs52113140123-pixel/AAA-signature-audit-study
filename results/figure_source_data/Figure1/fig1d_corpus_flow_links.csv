@@ -1,0 +1,22 @@
+from,to,n,class
+Records,Full text,194,
+Full text,Eligible,87,
+Full text,Not eligible,107,
+Records,Abstract only,54,
+Abstract only,Eligible,17,
+Abstract only,Not eligible,37,
+Eligible,No dataset validation,30,
+No dataset validation,Evaluable,29,No dataset validation
+No dataset validation,Not evaluable,1,No dataset validation
+Evaluable,Replicating,6,No dataset validation
+Evaluable,Not replicating,23,No dataset validation
+Eligible,Internal only,29,
+Internal only,Evaluable,29,Internal only
+Internal only,Not evaluable,0,Internal only
+Evaluable,Replicating,2,Internal only
+Evaluable,Not replicating,27,Internal only
+Eligible,External public dataset,45,
+External public dataset,Evaluable,44,External public dataset
+External public dataset,Not evaluable,1,External public dataset
+Evaluable,Replicating,9,External public dataset
+Evaluable,Not replicating,35,External public dataset

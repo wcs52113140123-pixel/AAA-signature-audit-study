@@ -1,0 +1,8 @@
+cohort,n_case,n_ctrl,null_q95_median,papers_using,informative,status,min_per_group,pct_unbeatable_null
+GSE232911,76,13,0.951467611336032,9,True,informative,13,0.0
+GSE57691,49,10,0.942959183673469,74,True,informative,10,0.0
+GSE7084,7,8,1.0,36,False,uninformative (null q95 = 1.0),7,94.23076923076923
+GSE183464,7,7,1.0,15,False,uninformative (null q95 = 1.0),7,100.0
+GSE202267,4,4,1.0,2,False,uninformative (null q95 = 1.0),4,99.01960784313725
+GSE269845,4,5,1.0,3,False,uninformative (null q95 = 1.0),4,100.0
+GSE47472,14,8,,52,False,excluded: probe-value misalignment,8,

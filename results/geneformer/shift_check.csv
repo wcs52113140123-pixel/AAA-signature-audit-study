@@ -1,0 +1,5 @@
+metric,count
+cell_indices,400
+shards,800
+gene_cell_observations,222313
+distinct_genes,12611

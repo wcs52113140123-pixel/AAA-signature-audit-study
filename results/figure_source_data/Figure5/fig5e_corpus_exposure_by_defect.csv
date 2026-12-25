@@ -1,0 +1,7 @@
+defect,n_papers,exposure_definition,confirmed_defect
+GSE98278 re-deposit of GSE57691,10,papers training on GSE57691 and validating on GSE98278 (or reverse),True
+GSE47472 misalignment,52,papers using GSE47472,True
+GSE47472/57691 donors (inconclusive),21,papers splitting the two series,False
+GSE183464 sex labels,15,papers using GSE183464,True
+GSE166676 contamination,19,papers using GSE166676,True
+GSE205071 constant column,2,papers using GSE205071,True

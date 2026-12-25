@@ -1,0 +1,26 @@
+step,stage,n,note
+Q2_PubMed_signature_query,identification,161,rerun 2026-12-05; pilot 161; drift 0
+E1_EuropePMC_GSE_anchored_fulltext,identification,163,rerun; pilot 163; drift 0
+E1_reviews_removed,identification,2,"pubType contains review (39247022, 41630698)"
+E1_nonreview,identification,161,pilot 161; drift 0
+Overlap_Q2_E1nonreview,identification,74,pilot 74; drift 0
+Union_records,identification,248,pilot 248; drift 0; identical PMID set to pilot sampling frame
+EuropePMC_core_metadata,retrieval,246,"2 preprint-indexed PMIDs (37461445, 42990274) via PubMed efetch"
+With_PMCID,retrieval,197,
+Fulltext_PMC_XML_obtained,retrieval,193,Europe PMC fullTextXML 130 + NCBI PMC efetch 63 (incl. 2 retried after HTTP 429); 4 PMC records returned no body
+Fulltext_OA_PDF_other_source,retrieval,1,"40301103 via OA PDF (J-STAGE); 24 other candidate DOIs attempted, not retrievable"
+Abstract_only,retrieval,54,publisher full text unavailable at extraction
+Pilot_sample_reused,screening,50,27 eligible / 23 not; re-verified (regex) and direction re-read
+Nonpilot_records,screening,198,
+Excluded_title_abstract_provisional,screening,94,"inclusive assisted title and abstract assessment, provisional"
+Rescued_from_TA_exclusion,screening,13,full text has GSE + >=3 signature keywords
+Excluded_TA_final,screening,81,
+Nonpilot_full_assessment,eligibility,117,85 assessed by LLM full-text/abstract extraction (3 of these overridden on manual reading) + 32 assessed by manual reading only
+Nonpilot_eligible,eligibility,77,
+Nonpilot_ineligible_after_assessment,eligibility,40,
+Eligible_total,included,104,27 pilot + nonpilot
+Eligible_fulltext,included,87,
+Eligible_abstract_only_provisional,included,17,provisional
+Eligible_hand_checked_fully,verification,42,15 manual extraction + 27 LLM rows hand-checked
+Eligible_pilot_adjudicated,verification,26,pilot manual adjudication + direction snippets re-read
+Final_author_review,final_verification,248,All screening decisions and applicable extractions were reviewed by the authors. Earlier checks are recorded separately.

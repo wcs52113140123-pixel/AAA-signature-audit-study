@@ -1,0 +1,17 @@
+analysis,rule,observed,expected,lo,hi,P
+primary (12 families),lenient,32,1.139,0,4,0.000999000999000999
+primary (12 families),strict,2,0.013,0,0,0.000999000999000999
+null percentile 80,lenient,57,12.403,7,19,0.000999000999000999
+null percentile 80,strict,20,0.485,0,2,0.000999000999000999
+null percentile 90,lenient,42,4.046,1,9,0.000999000999000999
+null percentile 90,strict,8,0.075,0,1,0.000999000999000999
+null percentile 95,lenient,32,1.139,0,4,0.000999000999000999
+null percentile 95,strict,2,0.013,0,0,0.000999000999000999
+null percentile 99,lenient,3,0.006,0,0,0.000999000999000999
+null percentile 99,strict,0,0,0,0,1
+full-text extractions only (n=71),lenient,26,0.83,0,3,0.000999000999000999
+full-text extractions only (n=71),strict,2,0.009,0,0,0.000999000999000999
+discovery cohorts named (n=77),lenient,29,0.899,0,3,0.000999000999000999
+discovery cohorts named (n=77),strict,2,0.011,0,0,0.000999000999000999
+cohorts with >=8 donors per group,lenient,41,2.231,0,6,0.000999000999000999
+cohorts with >=8 donors per group,strict,11,0.085,0,1,0.000999000999000999

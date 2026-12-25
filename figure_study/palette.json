@@ -1,0 +1,53 @@
+{
+  "semantic_map": {
+    "published_signature": "#0073C2",
+    "non_replicating_signature": "#93BDE6",
+    "matched_random_null": "#9E9E9E",
+    "null_band": "#DADADA",
+    "null_q95_line": "#3B3B3B",
+    "smc_stromal": "#F28E2B",
+    "immune": "#BB4A87",
+    "genetic_strict": "#20854E",
+    "genetic_intermediate": "#4DBB6A",
+    "genetic_loose": "#A8DDA0",
+    "cohort_GSE57691": "#00A1D5",
+    "cohort_GSE232911": "#631879",
+    "defect_flag": "#DC0000",
+    "uninformative_cohort_shade": "#F0F0F0",
+    "text_dark": "#1B1919",
+    "axis_grey": "#595959"
+  },
+  "cell_type_families": {
+    "stromal": {
+      "SMC": "#F28E2B",
+      "Fibroblast": "#B7470B",
+      "Pericyte": "#FAC369",
+      "Endothelial": "#8C5A2B"
+    },
+    "immune": {
+      "Macrophage/Mono": "#BB4A87",
+      "DC": "#E07BB5",
+      "Neutrophil": "#8E2C6B",
+      "Mast": "#F2A7CF",
+      "T": "#7A5195",
+      "NK": "#A98BD1",
+      "B": "#4B2C83",
+      "Plasma": "#D4B9E8"
+    }
+  },
+  "continuous": {
+    "sequential_signature": [
+      "#FFFFFF",
+      "#93BDE6",
+      "#0073C2",
+      "#003C67"
+    ],
+    "sequential_genetic": [
+      "#FFFFFF",
+      "#A8DDA0",
+      "#4DBB6A",
+      "#20854E",
+      "#0E4D2B"
+    ]
+  }
+}

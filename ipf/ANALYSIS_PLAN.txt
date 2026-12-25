@@ -1,0 +1,39 @@
+IPF VALIDATION OF SIGCALIB - ANALYSIS PLAN
+Fixed 2026-12-23 03:46 UTC, before any IPF expression value was analysed (only GEO sample annotations and PubMed records had been read).
+
+1 SIGNATURES. PubMed query stored in ipf/pubmed.json (295 records, run 2026-12-23). Eligible: human IPF; signature derived from
+  transcriptomic data; explicit final list of >=2 protein-coding genes presented as diagnostic, hub, key or biomarker genes for IPF
+  versus non-IPF. Excluded: purely prognostic signatures (outcome is survival), signatures derived from blood or BAL only, animal-only work,
+  miRNA/lncRNA/protein/metabolite lists, reviews. Shared-disease papers (IPF plus another disease) are eligible.
+  Source: abstract first; PMC full text where the abstract gives no list. One signature per paper: the final (smallest named) gene panel.
+  Every symbol is string-matched against the source text. Symbols mapped to current HGNC.
+2 COHORTS. GEO bulk expression of whole human lung tissue with IPF and non-ILD control lung; >=6 donors per group; >=10,000 gene symbols;
+  one platform per series (the largest); samples averaged per donor. Excluded: cultured cells, microdissected or FFPE material, blood, BAL.
+  Arrays: depositor's log2 matrix. RNA-seq: log2(CPM+1) from counts, else log2(FPKM+1).
+3 SHARED DONORS. Series that share donors or a tissue repository, by published donor IDs or by the best-partner-gap scan, form one family.
+  A cohort in the family of the held-out cohort is not used to learn directions, and is not external for a signature discovered in that family.
+4 PRIMARY ANALYSIS. sigcalib v0.2.0 functions unchanged (prepare_cohort, matched_null, replication_calls, null_replication_count);
+  B = 1000 matched null sets; seed 1. A cohort is informative for a signature if matched-null q95 < 0.999. Primary call: external AUC above null q95
+  in at least half of the informative external cohorts. Strict call: in all. Expected count from 1000 null corpora. PRIMARY TEST: observed versus
+  expected lenient count, one-sided P. The informative-cohort restriction is fixed in advance here (it was post hoc in the AAA analysis).
+5 SECONDARY. (a) strict call; (b) FDR lists; (c) thresholds q90, q95, q99; (d) excluding abstract-only extractions;
+  (e) gene-overlap: random maximal gene-disjoint subsets; (f) composition baseline: unfitted alveolar-epithelial minus mesenchymal fraction
+  (NNLS, reference pseudobulk from GSE136831, authors' annotation), direction fixed: lower in IPF; compared with each signature's external AUC;
+  (g) sex concordance and overlap scan as integrity checks; (h) diseased-control contrast: IPF versus other ILD where a cohort has >=8 of both.
+6 REPORTING. All results are reported whichever way they fall. Any departure from this plan is listed as such.
+
+AMENDMENT 1 (2026-12-23 03:52 UTC, still before any expression value was analysed).
+Published sample identifiers show that the large series share donors from the Lung Tissue Research Consortium (LTRC): 120 LTRC donor IDs occur in both
+GSE32537 and GSE47460, and GSE92592, GSE173355, GSE199152, GSE150910 and GSE175457 also draw on LTRC. The null corpora treat cohorts as independent,
+so each family contributes ONE held-out cohort: the largest member with a genome-wide matrix and >=8 donors per group. The other members serve for the
+overlap-scan benchmark (LTRC IDs give the ground truth) and for a sensitivity analysis that ignores families (the naive design used in the literature).
+GSE17978 (deposited as isolated cells), GSE99621 (3 patients) and GSE68239 (5 patients) are excluded by rule 2.
+
+AMENDMENT 2 (2026-12-23 03:57 UTC, after inspecting value ranges only, before any case-control comparison).
+Scoring ranks genes within a sample and the null is matched on expression level, so a cohort must be released on an abundance scale. GSE53845 (two-colour log-ratios) and
+GSE175457 (standardised residuals) are therefore excluded as held-out and training cohorts. Papers 125 (derived from BAL) and 274 (gene list only partly named) are excluded as ineligible.
+
+AMENDMENT 3 (2026-12-23 04:00 UTC, after the overlap scan, before any signature was scored).
+Families and held-out representative: LTRC -> GSE150910 (members GSE32537, GSE47460, GSE92592, GSE173355, GSE199152, GSE175457); Leuven -> GSE184316 (GSE124685: same donor IDs; equal size,
+representative has more genes); Pittsburgh arrays -> GSE10667 (GSE15197: scan found the same specimens). Single-member families: GSE110147, GSE24206, GSE21369, GSE48149, GSE213001, GSE134692,
+GSE52463, GSE199949, GSE231693. Held-out set = 12 cohorts. GSE32537 and members are used only in the family-ignoring sensitivity analysis and scan benchmark.

@@ -1,0 +1,18 @@
+# Packages installed in the Geneformer virtual environment (Python 3.10.12; it also used the system site-packages)
+accelerate==1.1.1
+click==8.5.1
+datasets==2.21.0
+dill==0.3.8
+fsspec==2024.6.1
+geneformer==0.1.0
+hf_xet==1.8.0
+httpcore2==2.14.0
+httpx2==2.14.0
+huggingface_hub==0.36.2
+idna==3.21
+loompy==3.0.8
+multiprocess==0.70.16
+numpy_groupies==0.14.3
+pip==26.3
+setuptools==59.6.0
+truststore==0.10.5

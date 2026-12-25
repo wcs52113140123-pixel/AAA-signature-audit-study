@@ -1,0 +1,6 @@
+analysis,variant,n,auc_median,null_median,exceed_q95,expected_exceed,below_q05,fdr_lt_0.10,fdr_lt_0.05,min_fdr,complete_pairs,median_frac_higher,min_p
+unpaired_eval_task,original,104,0.493055555555556,0.520833333333333,2,5.2,14.0,0,0.0,1.0,,,
+unpaired_eval_task,excl_15_007,104,0.528925619834711,0.528925619834711,6,5.2,11.0,0,0.0,0.831168831168831,,,
+paired_within_patient,original,104,,,1,5.2,,0,,1.0,11.0,0.454545454545455,0.0419161676646707
+paired_within_patient,excl_15_007,104,,,1,5.2,,0,,0.994677312042581,10.0,0.5,0.05
+paired_within_patient,excl_15_007_fix14010,104,,,4,5.2,,0,,0.960079840319361,11.0,0.5,0.032
